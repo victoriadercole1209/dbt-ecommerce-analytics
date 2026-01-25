@@ -1,15 +1,81 @@
-Welcome to your new dbt project!
+# 📊 Ecommerce Analytics with dbt
 
-### Using the starter project
+This project is an end-to-end analytics pipeline built with **dbt** and **DuckDB**.
 
-Try running the following commands:
-- dbt run
-- dbt test
+It simulates a real-world ecommerce data workflow, transforming raw transactional data into analytics-ready datasets.
+
+---
+
+## 🚀 Project Overview
+
+The project follows modern analytics engineering best practices:
+
+Raw → Staging → Intermediate → Marts
+
+### Architecture:
+
+- **Seeds**: Raw ecommerce data (orders, customers, products)
+- **Staging**: Data cleaning and standardization
+- **Intermediate**: Business logic and joins
+- **Marts**: Final fact and dimension tables
+- **Tests**: Data quality validations
+- **Docs**: Auto-generated documentation
+
+---
+
+## 📂 Project Structure
+´´´
+models/
+├── staging/
+├── intermediate/
+├── marts/
+seeds/
+´´´
 
 
-### Resources:
-- Learn more about dbt [in the docs](https://docs.getdbt.com/docs/introduction)
-- Check out [Discourse](https://discourse.getdbt.com/) for commonly asked questions and answers
-- Join the [chat](https://community.getdbt.com/) on Slack for live discussions and support
-- Find [dbt events](https://events.getdbt.com) near you
-- Check out [the blog](https://blog.getdbt.com/) for the latest news on dbt's development and best practices
+---
+
+## 🛠️ Technologies
+
+- dbt
+- DuckDB
+- SQL
+- Git & GitHub
+
+---
+
+## 📈 Models
+
+### Fact Table
+- `fct_orders`: Orders metrics for analysis
+
+### Dimension Table
+- `dim_customers`: Customer attributes
+
+---
+
+## ✅ Data Quality
+
+Automated tests ensure:
+
+- No null primary keys
+- Referential integrity
+- Valid numeric ranges
+
+---
+
+## 📚 Documentation
+
+The project includes dbt-generated documentation:
+
+```bash
+dbt docs generate
+dbt docs serve
+```
+
+---
+
+👩‍💻 Author
+
+Maria Victoria Dercole
+Data Scientist Student
