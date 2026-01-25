@@ -24,13 +24,13 @@ Raw → Staging → Intermediate → Marts
 ---
 
 ## 📂 Project Structure
-´´´
+```
 models/
 ├── staging/
 ├── intermediate/
 ├── marts/
 seeds/
-´´´
+```
 
 
 ---
