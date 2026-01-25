@@ -1,0 +1,168 @@
+customer_id,first_name,last_name,email,phone,birth_date,city,country,postal_code,segment,registration_date,last_login,is_verified,accepts_marketing
+1,Gabriel,González,gabriel.gonzález1@email.com,+1 437-694-1216,1971-04-20,La Plata,México,91421,Bronze,2023-09-07,2024-10-21,true,1
+2,Camila,Martínez,camila.martínez2@email.com,+1 786-448-9278,1987-04-25,Santa Fe,Uruguay,14316,Gold,2021-11-12,2024-03-10,false,0
+3,Valentina,Ramírez,valentina.ramírez3@email.com,+1 400-599-9263,2001-10-30,Mar del Plata,México,81202,Bronze,2023-11-10,2023-11-14,true,0
+4,Pedro,Sánchez,pedro.sánchez4@email.com,+1 423-301-3610,1972-07-21,Rosario,México,56033,Bronze,2021-05-14,2024-04-22,true,0
+5,Pedro,Fernández,pedro.fernández5@email.com,+1 220-926-7498,2004-05-26,Neuquén,Argentina,60874,Gold,2020-08-02,2023-09-30,false,0
+6,Sofía,Torres,sofía.torres6@email.com,+1 382-233-7924,1969-12-17,Rosario,Chile,23744,Bronze,2023-02-13,2024-02-26,true,0
+7,Martín,Pérez,martín.pérez7@email.com,+1 655-633-7630,1987-10-09,Salta,Perú,80829,Bronze,2020-07-26,2020-12-24,true,0
+8,Laura,Fernández,laura.fernández8@email.com,+1 328-634-9320,1960-08-24,La Plata,Argentina,86632,Platinum,2022-03-20,2023-12-28,true,0
+9,Laura,Fernández,laura.fernández9@email.com,+1 870-675-4645,1961-06-24,Santa Fe,Uruguay,85459,Gold,2023-09-01,2025-01-12,true,0
+10,Diego,López,diego.lópez10@email.com,+1 210-171-4056,1970-04-19,Córdoba,Argentina,75825,Silver,2020-12-16,2025-02-18,false,1
+11,Sofía,Sánchez,sofía.sánchez11@email.com,+1 554-566-5042,1975-01-01,La Plata,Colombia,13323,Bronze,2020-11-03,2024-06-14,true,0
+12,Lucas,Ramírez,lucas.ramírez12@email.com,+1 917-863-9020,1970-02-10,Buenos Aires,Argentina,10848,Gold,2021-05-29,2025-01-20,true,0
+13,Valentina,Torres,valentina.torres13@email.com,+1 727-400-6778,2003-12-16,Mendoza,Colombia,11338,Platinum,2023-11-13,2023-12-01,true,1
+14,Carlos,Fernández,carlos.fernández14@email.com,+1 213-953-3477,1995-09-16,Rosario,México,86249,Platinum,2021-03-01,2024-04-22,true,1
+15,Pedro,Rodríguez,pedro.rodríguez15@email.com,+1 503-837-5883,1978-09-15,Santa Fe,Colombia,16668,Bronze,2020-11-27,2021-04-19,true,1
+16,Lucía,Ramírez,lucía.ramírez16@email.com,+1 536-892-3961,1978-11-04,Salta,Uruguay,25507,Silver,2022-05-26,2025-09-10,true,0
+17,María,Ramírez,maría.ramírez17@email.com,+1 838-879-9399,1971-02-16,Buenos Aires,Colombia,90505,Silver,2020-09-26,2022-12-01,true,1
+18,Lucía,Pérez,lucía.pérez18@email.com,+1 654-742-4303,1980-03-08,Santa Fe,Argentina,33781,Silver,2020-07-18,2022-05-17,true,0
+19,Ana,Pérez,ana.pérez19@email.com,+1 852-544-9221,2002-01-14,Mar del Plata,Chile,84240,Gold,2023-07-17,2024-06-09,false,0
+20,Ana,López,ana.lópez20@email.com,+1 435-358-1767,1967-02-15,Mar del Plata,Colombia,93894,Silver,2023-11-22,2024-05-27,false,0
+21,Pedro,González,pedro.gonzález21@email.com,+1 970-997-5898,1976-06-27,Santa Fe,Argentina,85048,Silver,2022-12-03,2023-01-08,true,1
+22,Mateo,Fernández,mateo.fernández22@email.com,+1 828-409-2862,1999-12-08,Neuquén,Chile,93223,Gold,2020-05-29,2021-04-12,true,0
+23,Pedro,Sánchez,pedro.sánchez23@email.com,+1 657-675-7151,1962-09-04,Neuquén,Argentina,85252,Gold,2021-02-05,2024-09-13,true,0
+24,Lucía,Pérez,lucía.pérez24@email.com,+1 905-440-4588,1978-11-11,Buenos Aires,Perú,40594,Platinum,2022-02-22,2024-09-30,true,1
+25,María,López,maría.lópez25@email.com,+1 599-385-7456,1971-10-19,Rosario,Argentina,10433,Gold,2022-01-10,2025-04-09,true,0
+26,Diego,López,diego.lópez26@email.com,+1 919-741-7838,1997-03-25,Mar del Plata,Colombia,63595,Gold,2023-12-18,2024-12-19,false,0
+27,Lucas,López,lucas.lópez27@email.com,+1 473-262-5175,1967-11-15,Rosario,Perú,91068,Silver,2022-03-31,2023-08-17,true,1
+28,Diego,Pérez,diego.pérez28@email.com,+1 387-645-3926,1989-02-12,Tucumán,Uruguay,95264,Platinum,2022-12-10,2024-06-02,true,0
+29,Sofía,García,sofía.garcía29@email.com,+1 969-863-5071,2003-02-22,Mar del Plata,Perú,58594,Gold,2024-03-08,2024-06-15,false,0
+30,Mateo,Sánchez,mateo.sánchez30@email.com,+1 886-936-5332,1987-11-12,La Plata,Argentina,13503,Platinum,2020-06-01,2021-11-19,true,0
+31,Lucía,González,lucía.gonzález31@email.com,+1 698-143-4249,1989-12-29,Mendoza,Argentina,30549,Bronze,2022-02-20,2023-06-22,true,0
+32,Martín,González,martín.gonzález32@email.com,+1 670-587-8719,1994-08-27,Mar del Plata,Colombia,69510,Bronze,2022-08-31,2025-03-27,true,0
+33,Juan,Martínez,juan.martínez33@email.com,+1 517-985-1661,1997-03-01,Mar del Plata,Argentina,36298,Platinum,2020-12-16,2025-09-03,true,1
+34,Juan,López,juan.lópez34@email.com,+1 413-242-3625,1995-02-02,La Plata,México,40531,Silver,2024-04-08,2025-02-17,true,0
+35,Mateo,López,mateo.lópez35@email.com,+1 426-276-6288,1996-11-05,Mendoza,Argentina,64841,Bronze,2022-01-04,2025-11-06,true,1
+36,Lucas,García,lucas.garcía36@email.com,+1 615-373-6002,1992-04-15,Rosario,Chile,44477,Gold,2023-09-18,2025-10-17,true,1
+37,Martín,Ramírez,martín.ramírez37@email.com,+1 558-385-7058,1982-09-23,Neuquén,Perú,79560,Bronze,2021-05-01,2023-01-03,false,1
+38,Valentina,Pérez,valentina.pérez38@email.com,+1 533-966-4435,2002-06-13,Santa Fe,Argentina,51274,Bronze,2023-12-28,2025-10-11,true,1
+39,Pedro,García,pedro.garcía39@email.com,+1 852-893-2472,1965-03-18,Buenos Aires,Argentina,58443,Platinum,2024-03-30,2025-03-22,false,1
+40,Diego,Pérez,diego.pérez40@email.com,+1 409-643-1226,1999-09-10,La Plata,Argentina,13874,Bronze,2020-06-05,2024-10-13,true,0
+41,Lucas,González,lucas.gonzález41@email.com,+1 959-177-2453,1978-02-25,Santa Fe,Uruguay,49335,Silver,2024-05-17,2024-06-07,true,1
+42,Mateo,Martínez,mateo.martínez42@email.com,+1 648-253-6662,1989-07-01,Rosario,Argentina,32912,Silver,2021-04-29,2024-06-26,true,0
+43,Juan,Ramírez,juan.ramírez43@email.com,+1 225-315-4473,2004-12-17,Salta,Argentina,34769,Silver,2022-04-28,2024-07-30,true,0
+44,Gabriel,Rodríguez,gabriel.rodríguez44@email.com,+1 620-725-2347,1961-09-26,Rosario,Argentina,15243,Platinum,2022-08-17,2024-02-02,true,1
+45,Lucía,Pérez,lucía.pérez45@email.com,+1 347-697-5251,1997-12-22,Neuquén,Argentina,75521,Platinum,2022-12-11,2024-12-17,true,0
+46,Martín,Pérez,martín.pérez46@email.com,+1 338-548-9587,1976-11-29,Santa Fe,Argentina,31637,Gold,2022-01-18,2024-07-06,true,0
+47,Carlos,Ramírez,carlos.ramírez47@email.com,+1 686-702-2237,1969-03-28,Mar del Plata,Colombia,12611,Platinum,2021-06-10,2025-09-21,false,0
+48,Juan,Martínez,juan.martínez48@email.com,+1 252-393-5580,1982-04-06,Mar del Plata,México,33587,Gold,2021-01-24,2025-10-20,true,1
+49,Lucía,Martínez,lucía.martínez49@email.com,+1 876-646-2856,1998-10-29,Buenos Aires,Colombia,22426,Silver,2022-03-21,2023-06-18,true,1
+50,Lucas,Martínez,lucas.martínez50@email.com,+1 345-939-2680,1986-11-16,Mar del Plata,Colombia,13399,Bronze,2020-07-15,2023-05-12,true,0
+51,Juan,Sánchez,juan.sánchez51@email.com,+1 428-833-9717,1965-10-05,Mar del Plata,Perú,19204,Gold,2021-01-03,2024-05-08,false,1
+52,Camila,González,camila.gonzález52@email.com,+1 437-503-2279,1965-10-13,Neuquén,Chile,87425,Gold,2020-12-14,2025-11-12,false,0
+53,Carlos,González,carlos.gonzález53@email.com,+1 492-768-3629,1966-07-13,Santa Fe,Argentina,85954,Gold,2024-05-06,2025-01-27,true,0
+54,Carlos,Rodríguez,carlos.rodríguez54@email.com,+1 984-488-6318,1977-07-15,Tucumán,Argentina,35731,Gold,2022-10-14,2025-12-23,false,1
+55,María,Pérez,maría.pérez55@email.com,+1 634-918-3430,1987-06-13,Buenos Aires,Argentina,63457,Bronze,2022-06-10,2023-01-08,true,0
+56,Valentina,Torres,valentina.torres56@email.com,+1 471-451-5357,2000-05-10,Salta,Argentina,11501,Gold,2020-08-06,2021-10-26,false,1
+57,Valentina,Pérez,valentina.pérez57@email.com,+1 521-714-4988,1989-12-09,Salta,Colombia,18376,Platinum,2023-11-24,2025-08-04,true,1
+58,Valentina,Rodríguez,valentina.rodríguez58@email.com,+1 738-770-8752,2005-12-30,Córdoba,Colombia,66368,Platinum,2021-04-09,2021-07-10,true,0
+59,Gabriel,López,gabriel.lópez59@email.com,+1 424-989-4569,1990-09-08,Rosario,Colombia,28490,Bronze,2020-03-13,2021-04-08,true,0
+60,Gabriel,Fernández,gabriel.fernández60@email.com,+1 389-751-9660,1982-12-15,Tucumán,México,86745,Platinum,2023-11-27,2025-03-02,false,0
+61,Laura,García,laura.garcía61@email.com,+1 630-438-7335,1988-05-19,Salta,Colombia,38487,Platinum,2021-03-16,2025-08-20,false,0
+62,Camila,Sánchez,camila.sánchez62@email.com,+1 202-711-8313,1988-02-23,Rosario,Uruguay,28025,Platinum,2021-07-15,2024-07-21,false,0
+63,Lucas,Rodríguez,lucas.rodríguez63@email.com,+1 328-543-7777,1982-04-28,Rosario,México,50214,Silver,2022-06-16,2022-10-17,true,0
+64,Laura,Fernández,laura.fernández64@email.com,+1 738-136-7595,1962-09-20,Rosario,Perú,18949,Platinum,2023-01-03,2025-11-24,false,1
+65,Lucía,Martínez,lucía.martínez65@email.com,+1 796-595-3260,1997-06-16,Buenos Aires,Chile,49903,Bronze,2022-06-07,2023-08-30,true,1
+66,Laura,García,laura.garcía66@email.com,+1 559-934-2608,1971-06-22,Mar del Plata,Perú,35959,Bronze,2021-05-08,2025-11-23,true,0
+67,Lucía,Ramírez,lucía.ramírez67@email.com,+1 711-206-9203,1984-02-18,Córdoba,México,89218,Silver,2021-05-22,2025-11-15,true,1
+68,Laura,Martínez,laura.martínez68@email.com,+1 941-691-7095,1985-10-03,Mendoza,Colombia,80577,Bronze,2024-03-31,2024-12-23,false,0
+69,Gabriel,Fernández,gabriel.fernández69@email.com,+1 544-683-7486,1965-01-10,Córdoba,Chile,58719,Platinum,2020-02-06,2023-04-05,true,0
+70,Laura,Ramírez,laura.ramírez70@email.com,+1 910-615-5143,1963-04-28,Mendoza,Uruguay,64440,Bronze,2020-11-18,2025-11-14,false,1
+71,Lucas,González,lucas.gonzález71@email.com,+1 624-853-4533,1967-05-30,Salta,Colombia,44773,Bronze,2020-08-31,2021-02-07,true,1
+72,Martín,López,martín.lópez72@email.com,+1 806-608-9455,1964-05-09,Mendoza,Argentina,90343,Silver,2020-10-18,2022-10-31,true,1
+73,Martín,Torres,martín.torres73@email.com,+1 792-994-7266,1961-06-17,Neuquén,Chile,58115,Gold,2024-02-10,2025-06-13,true,0
+74,María,Torres,maría.torres74@email.com,+1 781-657-8368,2004-06-23,La Plata,Perú,81883,Platinum,2022-12-27,2024-10-25,false,1
+75,Lucas,Rodríguez,lucas.rodríguez75@email.com,+1 402-168-2976,1974-04-17,Santa Fe,Argentina,51782,Platinum,2023-05-06,2024-09-24,false,1
+76,Pedro,Sánchez,pedro.sánchez76@email.com,+1 605-558-2261,1985-08-31,Rosario,Argentina,61291,Platinum,2023-09-03,2023-12-24,true,1
+77,Valentina,Martínez,valentina.martínez77@email.com,+1 950-620-3813,1995-04-23,Neuquén,Argentina,50262,Platinum,2020-12-06,2024-11-10,true,0
+78,Mateo,Rodríguez,mateo.rodríguez78@email.com,+1 409-834-7901,1988-01-11,Santa Fe,Uruguay,57098,Silver,2023-06-14,2024-01-29,false,1
+79,Mateo,Rodríguez,mateo.rodríguez79@email.com,+1 295-472-3412,1970-04-16,Rosario,Argentina,47689,Platinum,2024-02-10,2024-07-11,true,0
+80,Juan,García,juan.garcía80@email.com,+1 813-153-4282,1977-08-16,Salta,Uruguay,20394,Bronze,2022-07-24,2024-12-08,true,0
+81,Ana,López,ana.lópez81@email.com,+1 508-714-5207,1977-01-24,Salta,Argentina,29275,Silver,2021-01-24,2023-12-21,true,1
+82,Mateo,López,mateo.lópez82@email.com,+1 399-557-6638,1966-06-18,La Plata,Chile,29869,Platinum,2022-06-11,2024-05-09,true,1
+83,Camila,Ramírez,camila.ramírez83@email.com,+1 339-625-8077,1996-12-20,Tucumán,Uruguay,63118,Silver,2021-01-10,2022-08-30,true,0
+84,Laura,Pérez,laura.pérez84@email.com,+1 908-476-8859,2000-06-18,Tucumán,Argentina,93961,Gold,2023-12-29,2024-06-20,false,0
+85,Gabriel,Ramírez,gabriel.ramírez85@email.com,+1 439-888-5579,1976-01-05,Salta,Argentina,18199,Gold,2020-12-03,2024-11-24,true,1
+86,Laura,Pérez,laura.pérez86@email.com,+1 481-478-4494,1987-07-07,Buenos Aires,Argentina,59964,Platinum,2022-12-10,2025-01-28,true,1
+87,Valentina,Fernández,valentina.fernández87@email.com,+1 882-942-4059,1977-06-28,Salta,Argentina,89263,Platinum,2022-07-08,2024-05-25,false,1
+88,Ana,Ramírez,ana.ramírez88@email.com,+1 867-438-9952,1998-04-15,Córdoba,Perú,87810,Silver,2023-08-10,2024-04-16,false,0
+89,Diego,Ramírez,diego.ramírez89@email.com,+1 304-545-6084,1991-07-08,La Plata,Argentina,12070,Bronze,2023-02-13,2023-12-15,true,0
+90,María,Torres,maría.torres90@email.com,+1 353-407-2472,1978-02-19,La Plata,Argentina,20185,Bronze,2020-06-21,2024-02-10,true,1
+91,Ana,Sánchez,ana.sánchez91@email.com,+1 630-572-2758,1976-07-23,Salta,Argentina,89468,Platinum,2023-07-05,2023-12-07,true,1
+92,Laura,Torres,laura.torres92@email.com,+1 540-447-7242,1985-04-25,Tucumán,Argentina,58239,Platinum,2022-01-08,2025-04-06,false,1
+93,María,González,maría.gonzález93@email.com,+1 345-216-1688,1996-04-13,Salta,Perú,56438,Platinum,2024-04-27,2024-08-23,true,0
+94,Lucas,Martínez,lucas.martínez94@email.com,+1 847-544-2920,1971-01-25,La Plata,Perú,11259,Platinum,2022-06-14,2022-06-26,true,1
+95,Sofía,Pérez,sofía.pérez95@email.com,+1 933-349-2325,1970-05-28,Neuquén,México,70715,Bronze,2022-05-12,2022-11-09,true,0
+96,Valentina,García,valentina.garcía96@email.com,+1 584-252-3499,1969-05-04,Santa Fe,Colombia,88101,Silver,2021-05-06,2021-07-31,false,0
+97,Laura,Pérez,laura.pérez97@email.com,+1 609-500-2513,1971-04-12,Santa Fe,Argentina,19515,Silver,2023-11-21,2025-06-20,true,0
+98,Camila,Martínez,camila.martínez98@email.com,+1 677-495-1623,2003-05-23,Mar del Plata,Chile,60096,Gold,2023-11-29,2024-05-15,true,0
+99,Lucía,Ramírez,lucía.ramírez99@email.com,+1 632-325-6135,2002-06-28,Neuquén,Argentina,95022,Silver,2021-06-15,2023-06-18,true,1
+100,Diego,Pérez,diego.pérez100@email.com,+1 635-500-7317,1991-06-12,Córdoba,Argentina,62443,Bronze,2022-01-12,2025-09-24,true,1
+101,Ana,Rodríguez,ana.rodríguez101@email.com,+1 548-632-1493,1986-07-06,Salta,Argentina,50214,Silver,2023-11-08,2025-05-22,true,1
+102,Sofía,Ramírez,sofía.ramírez102@email.com,+1 668-393-1317,1998-12-23,Rosario,Colombia,43998,Gold,2020-08-21,2022-01-13,true,0
+103,María,González,maría.gonzález103@email.com,+1 909-332-1743,2003-01-04,Tucumán,Perú,83404,Platinum,2022-09-22,2024-07-11,false,1
+104,Juan,Sánchez,juan.sánchez104@email.com,+1 403-349-8438,1984-10-07,Tucumán,Argentina,76637,Silver,2022-05-06,2025-05-30,true,0
+105,Lucía,Pérez,lucía.pérez105@email.com,+1 279-278-5669,1968-05-19,Santa Fe,México,84197,Platinum,2023-12-18,2024-01-25,true,1
+106,Lucas,Ramírez,lucas.ramírez106@email.com,+1 490-931-9466,1985-10-31,Salta,Argentina,31581,Bronze,2023-03-03,2023-09-29,false,1
+107,Gabriel,Fernández,gabriel.fernández107@email.com,+1 695-168-5347,2000-12-24,Rosario,Colombia,97501,Platinum,2023-02-20,2023-07-03,true,0
+108,Lucía,Martínez,lucía.martínez108@email.com,+1 528-781-7494,1982-07-01,Mendoza,Colombia,64653,Bronze,2021-05-16,2023-09-09,false,1
+109,Pedro,Pérez,pedro.pérez109@email.com,+1 260-964-9795,2003-02-10,Mendoza,México,18572,Silver,2021-03-18,2023-06-20,true,1
+110,Diego,García,diego.garcía110@email.com,+1 546-453-8212,1961-01-26,Salta,Argentina,19070,Gold,2024-01-29,2024-02-20,false,0
+111,Mateo,Pérez,mateo.pérez111@email.com,+1 518-551-7227,1980-11-04,Mendoza,Uruguay,23714,Gold,2023-12-29,2024-08-21,true,1
+112,Camila,Sánchez,camila.sánchez112@email.com,+1 583-594-5168,1970-07-02,Neuquén,Perú,15051,Gold,2021-10-19,2024-09-21,true,1
+113,Laura,Martínez,laura.martínez113@email.com,+1 409-354-8993,1973-12-25,Mendoza,Argentina,20849,Silver,2022-07-21,2024-04-16,false,0
+114,Juan,Martínez,juan.martínez114@email.com,+1 394-235-3875,1978-11-21,Mar del Plata,Colombia,49687,Bronze,2021-03-05,2021-08-19,true,1
+115,Valentina,López,valentina.lópez115@email.com,+1 589-177-9708,1997-07-25,Tucumán,Uruguay,58453,Silver,2023-05-11,2023-09-01,true,0
+116,Lucas,López,lucas.lópez116@email.com,+1 209-824-8523,1985-04-25,Santa Fe,Perú,23344,Gold,2023-08-22,2023-08-31,true,1
+117,Carlos,Pérez,carlos.pérez117@email.com,+1 415-615-9117,1971-07-15,Mendoza,Uruguay,21336,Platinum,2023-04-20,2025-07-18,true,0
+118,Martín,Torres,martín.torres118@email.com,+1 982-211-4281,1968-09-12,Córdoba,Perú,63572,Silver,2023-11-04,2024-11-05,true,0
+119,María,Torres,maría.torres119@email.com,+1 863-507-7971,1984-10-29,Buenos Aires,Argentina,75719,Platinum,2020-04-21,2024-04-02,true,0
+120,Juan,Martínez,juan.martínez120@email.com,+1 567-141-2274,1964-03-10,Córdoba,Argentina,83375,Bronze,2020-08-04,2021-11-28,false,1
+121,Juan,Pérez,juan.pérez121@email.com,+1 937-942-1985,1974-08-16,Mar del Plata,Perú,25921,Gold,2023-03-27,2025-12-10,false,1
+122,Gabriel,Torres,gabriel.torres122@email.com,+1 310-823-2157,1980-02-17,Salta,Colombia,29065,Platinum,2022-04-17,2023-05-05,true,0
+123,Lucas,López,lucas.lópez123@email.com,+1 764-695-4987,2000-04-15,Neuquén,Argentina,21913,Platinum,2020-11-20,2022-02-26,true,0
+124,Ana,Rodríguez,ana.rodríguez124@email.com,+1 470-882-6902,1986-06-01,Salta,México,34857,Bronze,2020-12-02,2023-04-26,true,0
+125,Mateo,Rodríguez,mateo.rodríguez125@email.com,+1 913-679-9971,1962-08-16,Buenos Aires,Argentina,34189,Platinum,2022-08-17,2023-03-16,true,1
+126,Sofía,García,sofía.garcía126@email.com,+1 555-408-5073,1967-08-05,Rosario,Perú,74340,Silver,2022-02-16,2022-07-11,true,1
+127,Gabriel,Sánchez,gabriel.sánchez127@email.com,+1 798-783-8286,1969-04-04,Tucumán,Argentina,17000,Bronze,2022-12-31,2024-12-20,false,1
+128,Camila,González,camila.gonzález128@email.com,+1 735-833-9929,1974-05-03,La Plata,Perú,90271,Gold,2022-06-13,2024-05-24,true,1
+129,Camila,Martínez,camila.martínez129@email.com,+1 668-575-8079,1998-06-12,Córdoba,Chile,43863,Silver,2023-02-17,2024-07-24,true,0
+130,Martín,Martínez,martín.martínez130@email.com,+1 781-305-4696,1970-03-28,Mendoza,Colombia,30987,Gold,2020-02-10,2020-03-26,false,0
+131,Laura,Rodríguez,laura.rodríguez131@email.com,+1 762-682-5437,1981-11-20,Tucumán,Chile,98668,Silver,2022-03-04,2022-05-12,false,1
+132,María,Sánchez,maría.sánchez132@email.com,+1 368-558-8052,1979-09-07,Salta,Argentina,59119,Silver,2021-12-31,2024-07-14,true,0
+133,Pedro,López,pedro.lópez133@email.com,+1 202-714-6956,1967-08-08,Buenos Aires,Perú,16730,Silver,2021-05-23,2022-03-10,true,0
+134,Camila,González,camila.gonzález134@email.com,+1 241-925-1302,1986-02-14,Tucumán,México,83027,Platinum,2022-09-20,2024-03-14,true,0
+135,Camila,García,camila.garcía135@email.com,+1 523-887-8078,1986-07-27,La Plata,Argentina,73565,Silver,2021-04-14,2025-09-20,true,0
+136,Martín,Pérez,martín.pérez136@email.com,+1 830-276-3698,2004-09-09,Córdoba,Argentina,98883,Bronze,2022-02-16,2024-09-09,true,1
+137,Ana,González,ana.gonzález137@email.com,+1 468-713-6747,2001-03-27,Buenos Aires,Argentina,21922,Gold,2022-06-21,2024-04-09,true,1
+138,Valentina,González,valentina.gonzález138@email.com,+1 474-970-4503,1966-06-05,Neuquén,Colombia,27561,Bronze,2023-08-31,2024-03-09,true,1
+139,Diego,Sánchez,diego.sánchez139@email.com,+1 876-219-4808,1999-11-20,Mendoza,Colombia,57194,Gold,2022-10-16,2024-09-06,false,1
+140,Gabriel,Ramírez,gabriel.ramírez140@email.com,+1 391-679-5517,1996-01-27,Santa Fe,Colombia,11340,Silver,2022-10-17,2025-11-14,true,1
+141,Lucas,Rodríguez,lucas.rodríguez141@email.com,+1 686-769-5026,1979-04-27,Mar del Plata,México,12035,Gold,2024-02-11,2024-05-08,true,0
+142,Martín,García,martín.garcía142@email.com,+1 769-442-2854,1986-11-16,Salta,México,26894,Platinum,2020-03-10,2020-08-04,false,1
+143,Mateo,Martínez,mateo.martínez143@email.com,+1 286-164-3193,1969-04-09,La Plata,Argentina,60628,Platinum,2021-09-18,2023-06-05,false,0
+144,Ana,Ramírez,ana.ramírez144@email.com,+1 916-590-5750,1977-12-10,Buenos Aires,Perú,61855,Platinum,2022-04-20,2025-03-18,true,1
+145,Valentina,González,valentina.gonzález145@email.com,+1 477-872-9587,1978-02-20,La Plata,Perú,39281,Gold,2022-12-16,2026-01-06,true,0
+146,Mateo,Martínez,mateo.martínez146@email.com,+1 309-900-6676,1975-03-26,Santa Fe,Argentina,78800,Silver,2023-11-20,2024-07-12,true,1
+147,Laura,Rodríguez,laura.rodríguez147@email.com,+1 656-913-8574,1993-07-24,Neuquén,Argentina,82635,Platinum,2020-01-12,2023-03-23,false,0
+148,Diego,García,diego.garcía148@email.com,+1 971-910-1826,1989-10-27,Buenos Aires,Argentina,89484,Bronze,2023-06-08,2025-07-14,false,1
+149,Ana,Sánchez,ana.sánchez149@email.com,+1 974-863-6259,1990-11-16,La Plata,Argentina,20936,Gold,2022-09-08,2023-07-18,true,0
+150,María,Martínez,maría.martínez150@email.com,+1 756-335-6041,1976-09-16,Tucumán,Chile,30460,Gold,2021-10-18,2023-04-03,true,0
+151,Pedro,Torres,pedro.torres151@email.com,+1 641-846-6275,1963-11-06,Mendoza,Argentina,34061,Platinum,2021-08-05,2024-11-10,true,0
+152,Valentina,Sánchez,valentina.sánchez152@email.com,+1 901-979-4676,1966-05-26,La Plata,México,39783,Gold,2024-02-21,2024-12-17,true,0
+153,Camila,González,camila.gonzález153@email.com,+1 877-528-6536,2003-03-09,Mendoza,Uruguay,25447,Silver,2020-06-27,2021-02-13,true,1
+154,Lucía,Rodríguez,lucía.rodríguez154@email.com,+1 445-134-3240,1972-03-27,Buenos Aires,Argentina,14341,Platinum,2024-04-25,2024-12-19,true,1
+155,Pedro,Sánchez,pedro.sánchez155@email.com,+1 280-833-8650,1970-12-01,Santa Fe,Argentina,61779,Silver,2023-11-13,2025-02-15,false,0
+156,Ana,García,ana.garcía156@email.com,+1 271-446-4891,2004-01-16,Santa Fe,Chile,41592,Bronze,2020-09-23,2021-11-01,true,1
+157,Juan,López,juan.lópez157@email.com,+1 833-918-3530,1987-10-23,Salta,México,23003,Silver,2024-04-27,2025-04-23,false,0
+158,Martín,Ramírez,martín.ramírez158@email.com,+1 316-945-8452,1972-11-02,Mar del Plata,Colombia,61845,Bronze,2023-01-07,2024-03-23,false,0
+159,Lucas,López,lucas.lópez159@email.com,+1 305-276-9259,1960-02-02,Salta,México,83095,Gold,2023-12-05,2025-03-19,true,1
+160,Mateo,Sánchez,mateo.sánchez160@email.com,+1 688-141-6950,1979-01-07,La Plata,Argentina,47991,Silver,2023-08-05,2024-10-03,true,0
+161,Mateo,Ramírez,mateo.ramírez161@email.com,+1 614-928-1000,1976-08-09,Salta,Argentina,28900,Bronze,2022-10-06,2025-12-19,true,1
+162,Pedro,González,pedro.gonzález162@email.com,+1 290-188-6879,1987-10-01,Córdoba,Uruguay,22836,Platinum,2020-07-25,2023-06-24,true,0
+163,Valentina,Martínez,valentina.martínez163@email.com,+1 286-902-1361,1974-03-06,Córdoba,Argentina,68559,Gold,2023-02-16,2025-08-08,true,0
+164,Lucía,Rodríguez,lucía.rodríguez164@email.com,+1 391-650-6739,1996-09-28,Mendoza,México,92128,Platinum,2023-08-06,2024-06-24,true,0
+165,Sofía,González,sofía.gonzález165@email.com,+1 329-566-8823,1973-06-27,Rosario,Perú,98768,Silver,2021-09-03,2024-04-09,true,1
+166,María,García,maría.garcía166@email.com,+1 616-558-4032,1993-03-10,Mar del Plata,Chile,51146,Platinum,2022-05-24,2025-05-30,true,1
+167,Carlos,Ramírez,carlos.ramírez167@email.com,+1 910-300-8387,1988-03-27,Rosario,Perú,86386,Silver,2021-09-30,2023-07-11,true,0
