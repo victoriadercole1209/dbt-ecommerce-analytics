@@ -72,10 +72,17 @@ The project includes dbt-generated documentation:
 dbt docs generate
 dbt docs serve
 ```
+---
+- [x] Layered architecture (staging → intermediate → marts)
+- [x] Model documentation in schema.yml
+- [x] Primary keys tested (unique + not_null)
+- [x] dbt docs generated successfully
+- [x] dbt build passes without errors
 
 ---
 
 👩‍💻 Author
 
 Maria Victoria Dercole
+
 Data Scientist Student
