@@ -1,88 +1,40 @@
-# 📊 Ecommerce Analytics with dbt
+# 📊 Ecommerce Analytics with dbt + DuckDB
 
-This project is an end-to-end analytics pipeline built with **dbt** and **DuckDB**.
+End-to-end analytics engineering project that transforms raw ecommerce transactional data into analytics-ready datasets using **dbt** and **DuckDB**.
 
-It simulates a real-world ecommerce data workflow, transforming raw transactional data into analytics-ready datasets.
-
----
-
-## 🚀 Project Overview
-
-The project follows modern analytics engineering best practices:
-
-Raw → Staging → Intermediate → Marts
-
-### Architecture:
-
-- **Seeds**: Raw ecommerce data (orders, customers, products)
-- **Staging**: Data cleaning and standardization
-- **Intermediate**: Business logic and joins
-- **Marts**: Final fact and dimension tables
-- **Tests**: Data quality validations
-- **Docs**: Auto-generated documentation
+[![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white)](https://www.getdbt.com/)
+[![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black)](https://duckdb.org/)
+[![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)]()
 
 ---
 
-## 📂 Project Structure
-```
-models/
-├── staging/
-├── intermediate/
-├── marts/
-seeds/
-```
+## 🎯 Business Context
 
+This project simulates the analytics layer of an ecommerce company that needs to:
 
----
+- Track **order volume, revenue and average order value** over time
+- Segment **customers by behavior**
+- Monitor **product performance** across categories
+- Ensure **data quality** before data reaches BI dashboards
 
-## 🛠️ Technologies
-
-- dbt
-- DuckDB
-- SQL
-- Git & GitHub
+The pipeline transforms raw transactional data (orders, customers, products) into analytics-ready fact and dimension tables that feed dashboards and ad-hoc analysis.
 
 ---
 
-## 📈 Models
-
-### Fact Table
-- `fct_orders`: Orders metrics for analysis
-
-### Dimension Table
-- `dim_customers`: Customer attributes
-
----
-
-## ✅ Data Quality
-
-Automated tests ensure:
-
-- No null primary keys
-- Referential integrity
-- Valid numeric ranges
-
----
-
-## 📚 Documentation
-
-The project includes dbt-generated documentation:
+## ⚡ Quickstart
 
 ```bash
+# 1. Clone the repo
+git clone https://github.com/victoriadercole1209/dbt-ecommerce-analytics
+cd dbt-ecommerce-analytics
+
+# 2. Install dependencies
+pip install -r requirements.txt
+
+# 3. Run the pipeline
+dbt seed
+dbt build
+
+# 4. (Optional) Generate and view docs
 dbt docs generate
 dbt docs serve
-```
----
-- [x] Layered architecture (staging → intermediate → marts)
-- [x] Model documentation in schema.yml
-- [x] Primary keys tested (unique + not_null)
-- [x] dbt docs generated successfully
-- [x] dbt build passes without errors
-
----
-
-👩‍💻 Author
-
-Maria Victoria Dercole
-
-Data Scientist Student
