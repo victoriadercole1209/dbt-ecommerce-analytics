@@ -139,5 +139,5 @@ dbt docs serve
 ## 👩‍💻 Author
 
 **Maria Victoria D'Ercole**  
-Data Science Student @ UNSAM | P&A Intern at JPMorganChase  
+Data Science Student @ UNSAM | Latin America & Canada P&A Intern at JPMorganChase  
 [LinkedIn](https://www.linkedin.com/in/maria-victoria-dercole) • [GitHub](https://github.com/victoriadercole1209)
