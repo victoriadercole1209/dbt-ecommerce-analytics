@@ -1,4 +1,8 @@
+# DuckDB files
+*.duckdb
+*.duckdb.wal
 
+# dbt artifacts
 target/
 dbt_packages/
 logs/
